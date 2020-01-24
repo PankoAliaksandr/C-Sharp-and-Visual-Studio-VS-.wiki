@@ -74,7 +74,9 @@ class DelegateSample
 # Explanations:
 ```C# public delegate bool ComparisonHandler(int first, int second); ```
 * Now **DelegateSample.ComparisonHandler** is a new type. Now we know that every object of this type(method with parameters **(1)** (int first, int second) and which returns "bool") can be used instead where parameter of type "ComparisonHandler" is placed.
+
 ```C# public static void BubbleSort(int[] items, ComparisonHandler comparisonMethod)```
+
 * This line indicates that the algorithm needs 2 parameters: 
 1. items to sort (array of type int)
 2. sorting method (method with has 2 params of type **(1)** and returns "bool")
