@@ -33,6 +33,14 @@ A task list is a very useful feature in VS. To use it just use comments "todo" i
 # Collapce All
 To improve readability of a large piece of code collapce it: **Edit -> Outlining -> Toggle All outlining**
 
+# Change Assembly version
+When you realease a new version of a product it is important to mention this fact. This is done using an Assembly information. To update the version:
+1. Right click on a project (not a solution) 
+2. Properties
+3. Assembly Information
+4. Update Assembly version
+Note: Assembly version should be changed only with a big new release. File version exists to track smaller development changes. With change of the assembly version all developers must update all the referenses, change of the file version does not require any update of referenses.
+
 
 
 
