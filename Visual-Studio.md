@@ -46,7 +46,7 @@ Note: Assembly version should be changed only with a big new release. File versi
 2. Naviagate to the corresponding folder (where the file is stored)
 3. With right click choose  add items to folder
 
-
+![add new](https://github.com/PankoAliaksandr/C-Sharp-and-Visual-Studio-VS-/blob/master/add_file_to_VM.png)
 
 
 
