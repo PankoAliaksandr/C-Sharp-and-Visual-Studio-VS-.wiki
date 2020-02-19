@@ -41,6 +41,11 @@ When you realease a new version of a product it is important to mention this fac
 4. Update Assembly version
 Note: Assembly version should be changed only with a big new release. File version exists to track smaller development changes. With change of the assembly version all developers must update all the referenses, change of the file version does not require any update of referenses.
 
+# Add somenew file to version management
+1. Open source control explorer
+2. Naviagate to the corresponding folder (where the file is stored)
+3. With right click choose  add items to folder
+
 
 
 
