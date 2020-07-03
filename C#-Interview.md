@@ -1,6 +1,18 @@
 C# is an **object-oriented programming** language that runs on the **.NET Framework**.
 
 # What is OOP?
+* Encapsulation
+* Inheritance
+* Polymorphism
+
+
+## Some definitions and notes
+* Overloading - the same method name but different parameters and return value (within 1 class). E.g. overloaded constructors
+* in C# there is also "internal" access modifier (The code is only accessible within its own assembly, but not from another assembly.)
+* "protected internal" and "private protected" modifiers
+* Overriding Methods. Polymorphism uses inherited methods to perform different tasks. (same name different body)
+* The base class method by default overwrites the child method. So don't forget to use virtual (in base) + override (in child)
+
 # What is .NET Framework?
 
 # Related definitions
@@ -11,13 +23,31 @@ C# is an **object-oriented programming** language that runs on the **.NET Framew
 * strings work like arrays: string s -> s[0]
 * everything is an object with properties
 * exists else if () statement: short form is done with ?:
-* 
+* exists switch-case-break
+* **LOOPS:** while,do-while,for, foreach with break and continue
+* create an array: type[] name = new type [length] OR = {value1,values2...}
+* Incheritance is done so **Class Car:Vechicle**
+* try{}catch{}finally{}
+* Cast type explicit with **(int) myDoubleVar** = Convert.ToInt32
+* % - modulus operator (5%2 = 1)
+* != not equal
+* & - logical (mostly should not be used)  AND  && - does not calculate RHS if LFS is false
+* | - logical OR    ||   
+* ^ - logical XOR   the same as !=
+* In C# there are properties: A property is like a combination of a variable and a method, and it has two methods: a get and a set method
+* sealed keyword does not allow to create a child class: **sealed class Vehicle** 
 
 # Types
 * bool
 * string
 * int
-* 
+* long (L)
+* char
+* float (F)
+* double (D)
+* const int/string...
+* int[]...
+*
 
 # Important Properties and Methods
 * .Length
@@ -51,5 +81,6 @@ default:
     break;
 }
 ```
-
-
+* Array.Sort(array)
+* String.Substring()
+* String.IndexOf
