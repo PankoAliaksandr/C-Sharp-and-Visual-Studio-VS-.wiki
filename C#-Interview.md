@@ -4,6 +4,7 @@ C# is an **object-oriented programming** language that runs on the **.NET Framew
 * Encapsulation
 * Inheritance
 * Polymorphism
+* Abstraction (Abstract class / Interface)
 
 
 ## Some definitions and notes
@@ -11,7 +12,14 @@ C# is an **object-oriented programming** language that runs on the **.NET Framew
 * in C# there is also "internal" access modifier (The code is only accessible within its own assembly, but not from another assembly.)
 * "protected internal" and "private protected" modifiers
 * Overriding Methods. Polymorphism uses inherited methods to perform different tasks. (same name different body)
-* The base class method by default overwrites the child method. So don't forget to use virtual (in base) + override (in child)
+* The base class method by default overwrites the child method. So don't forget to use **virtual** (in base) + **override** (in child)
+* Abstract class - cannot by instanciated. **May** contain abstract methods. But also can contain implemented methods (with body). **abstract class Animal{}**
+* Abstract method - method w/o a body
+* If in base class there is an **abstract** method in child class only **override** is required (abstract already means virtual in the base, so virtual in base is not used for abstract methods)
+* An interface is a completely "abstract class", which can only contain abstract methods and properties (with empty bodies):  **interface Animal{}** 
+* By default, members of an interface are abstract and public. Note: Interfaces can contain properties and methods, but not fields.
+* You do not have to use the **override** keyword when implementing an interface (it is already obvious)
+* An interface cannot contain a constructor (as it cannot be used to create objects)
 
 # What is .NET Framework?
 
@@ -36,9 +44,13 @@ C# is an **object-oriented programming** language that runs on the **.NET Framew
 * ^ - logical XOR   the same as !=
 * In C# there are properties: A property is like a combination of a variable and a method, and it has two methods: a get and a set method
 * sealed keyword does not allow to create a child class: **sealed class Vehicle** 
+*  C# does not support "multiple inheritance" (a class can only inherit from one base class). However, it can be achieved with interfaces, because the class can implement multiple interfaces. Note: To implement multiple interfaces, separate them with a comma (see example below).
 
 # Types
 * bool
+* An enum is a special "class" that represents a group of constants **enum Levels {}**
+
+
 * string
 * int
 * long (L)
@@ -84,3 +96,4 @@ default:
 * Array.Sort(array)
 * String.Substring()
 * String.IndexOf
+* using System.IO;  File.WriteAllText();  // use the file class with methods
