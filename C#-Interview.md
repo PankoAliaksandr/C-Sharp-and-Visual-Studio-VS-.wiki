@@ -23,6 +23,26 @@ C# is an **object-oriented programming** language that runs on the **.NET Framew
 
 # What is .NET Framework?
 
+# What is ADO.NET (ActiveX Data Object)
+* ADO.NET provides consistent access to data sources such as SQL Server and XML, and to data sources exposed through OLE DB and ODBC.
+* Data-sharing consumer applications can use ADO.NET to connect to these data sources and retrieve, handle, and update the data that they contain.
+* ADO.NET separates data access from data manipulation into discrete components that can be used separately or in tandem. ADO.NET includes .NET Framework data providers for connecting to a database, executing commands, and retrieving results.
+
+* An **ODBC** driver uses the Open Database Connectivity (ODBC) interface by Microsoft that allows applications to access data in database management systems (DBMS) using SQL as a standard for accessing the data.
+* OLE DB an API designed by Microsoft, allows accessing data from a variety of sources in a uniform manner.
+
+ADO.NET data providers:
+* SqlClient (System.Data.SqlClient)
+
+* OleDb (System.Data.OleDb)
+
+* Odbc (System.Data.Odbc)
+
+* OracleClient (System.Data.OracleClient)
+
+# Entity Framework 
+Entity Framework Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations. EF Core works with many databases, including SQL Database (on-premises and Azure), SQLite, MySQL, PostgreSQL, and Azure Cosmos DB.
+
 # Related definitions
 * An **IDE** (Integrated Development Environment) is used to edit and compile code
 
